@@ -1,8 +1,9 @@
 {
- "version": 18,
- "sha256": "c6ea3817cb9ede994ab757e1dc81d91a274816931ac72be962144200d4e99ac2",
+ "version": 19,
+ "sha256": "de60fd76c6c75a3211cee714abd0d3b5272692b7812613e5f665882a92d0eb98",
  "notes": [
-  "The Runner, Crawler, Dead Gunslinger and Undead Rider show up sooner",
-  "The game now updates itself"
+  "New home menu, with Controls on its own page",
+  "New game starts a new game right away, and asks Yes or No if you have a save",
+  "Continue is grey when there is no save"
  ]
 }
