@@ -1,10 +1,9 @@
 {
- "version": 27,
- "sha256": "65b3422817160f0236bc6aa3323c9edcdc4f3012c0cfc145191d6d0486dfe2dc",
+ "version": 28,
+ "sha256": "a1d633a17378fce69e9471bcb5d88887e9a1b25de2f10a34276ff5b03a0d23ba",
  "notes": [
-  "Fixed: the last night no longer gets stuck on a wave. Lost zombies come back to you",
-  "The last night shows how many zombies are left",
-  "Endings are for good now: once you finish one, you cannot go back and pick the other",
-  "Save the town and you can still visit the peaceful town, and your own town still has zombies"
+  "New voices for everyone who isn't a robot, picked by you",
+  "New zombie sounds made from real recordings: wandering, close up, attacking and dying",
+  "Zombies don't repeat the same sound twice in a row"
  ]
 }

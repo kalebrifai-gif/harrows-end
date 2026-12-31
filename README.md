@@ -27,3 +27,7 @@ Don't put out the lantern.
 The game updates itself when you're online, and your save is kept.
 
 *A Nighthusk game for Windows PC.*
+
+## Sound credits
+
+The people's voices were made with [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) by Kyutai, CC BY 4.0. The voices are invented and are not copies of real people. The zombie sounds were built from public domain (CC0) recordings on Freesound.
