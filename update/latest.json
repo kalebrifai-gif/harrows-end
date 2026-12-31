@@ -1,10 +1,9 @@
 {
- "version": 29,
- "sha256": "403606d7435409cdabcb1b99cc4e3e6297348246a073f26f03e484d2e8888ecb",
+ "version": 30,
+ "sha256": "6c42ded9dff6db271680c18aafddbf76dbd6e3d5bf688f6c9893846ccb27621a",
  "notes": [
-  "Old Unit 07 rides an old, rusty robot horse now. Yours stays clean and painted",
-  "You sit down on the stool to talk to him at the end",
-  "Fixed: the boss bar shows the right boss after you die and fight a different one",
-  "The saloon doors no longer block the camera in the last scene"
+  "Everyone in town looks like a real person now, with proper faces, hair, hands and clothes",
+  "People blink, and their mouths move when they talk",
+  "Fixed a white boulder sitting on Main Street in the peaceful town"
  ]
 }
