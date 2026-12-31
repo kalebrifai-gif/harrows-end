@@ -1,7 +1,10 @@
 {
- "version": 22,
- "sha256": "a03bbee06d5dadc2f07f405768f011024b8d041cfcc75077c7c3aacb9f0ac40b",
+ "version": 23,
+ "sha256": "4d597a6ab043f1a1f7b0fc27b6a69a0acfafda8017489aeb11b2bf4dad36a32e",
  "notes": [
-  "Fixed: Where It Fell now counts when you reach the saucer. If yours was stuck, go back to Dana"
+  "Fixed: you can get into your saloon in the burned town",
+  "The burned town is properly dark now, with one light on at the bar",
+  "Every bar on screen has a name and a brass frame",
+  "Your balcony guns help on the last night"
  ]
 }
