@@ -1,11 +1,8 @@
 {
- "version": 25,
- "sha256": "b04d11eb125918c816387c02765dd8d909a4cb7a5d22a3d1e25368ad6fee93e9",
+ "version": 26,
+ "sha256": "ebfc977b120cbc93e8b1cbc87f208afc2603f233c76cbfbd2ed7a8cd19902bdc",
  "notes": [
-  "Old Unit 07 says every word now, even your real kill count",
-  "People have human voices: Clementine, Doc, Ida, Pike, Dana, Hollis, Cutter, the Preacher and the Conductor",
-  "Zombies growl and shriek from the throat instead of buzzing",
-  "Fixed: pressing Esc while you talk to Old Unit 07 no longer gets you stuck",
-  "The rain is a little quieter"
+  "Fixed: Old Unit 07 no longer turns invisible after you die fighting him",
+  "New games show Level 1 next to the level bar"
  ]
 }
