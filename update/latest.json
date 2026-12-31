@@ -1,9 +1,10 @@
 {
- "version": 28,
- "sha256": "a1d633a17378fce69e9471bcb5d88887e9a1b25de2f10a34276ff5b03a0d23ba",
+ "version": 29,
+ "sha256": "403606d7435409cdabcb1b99cc4e3e6297348246a073f26f03e484d2e8888ecb",
  "notes": [
-  "New voices for everyone who isn't a robot, picked by you",
-  "New zombie sounds made from real recordings: wandering, close up, attacking and dying",
-  "Zombies don't repeat the same sound twice in a row"
+  "Old Unit 07 rides an old, rusty robot horse now. Yours stays clean and painted",
+  "You sit down on the stool to talk to him at the end",
+  "Fixed: the boss bar shows the right boss after you die and fight a different one",
+  "The saloon doors no longer block the camera in the last scene"
  ]
 }
