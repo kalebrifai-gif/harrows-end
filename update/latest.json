@@ -1,9 +1,9 @@
 {
- "version": 30,
- "sha256": "6c42ded9dff6db271680c18aafddbf76dbd6e3d5bf688f6c9893846ccb27621a",
+ "version": 31,
+ "sha256": "a661f7e0b59c091e87acc27436a2572102b4636ca440b5e029f143fdf2d947a1",
  "notes": [
-  "Everyone in town looks like a real person now, with proper faces, hair, hands and clothes",
-  "People blink, and their mouths move when they talk",
-  "Fixed a white boulder sitting on Main Street in the peaceful town"
+  "The barn at Vane Farm is rebuilt, with stalls, a hay loft you can climb to, and something dead inside",
+  "Go home from the peaceful town at the fence now, right where you came in",
+  "Bug check of the whole map: small fixes to the saucer, the undertaker, the stable, the train rails and the ROAD CLOSED sign"
  ]
 }
