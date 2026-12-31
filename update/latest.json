@@ -1,10 +1,8 @@
 {
- "version": 23,
- "sha256": "4d597a6ab043f1a1f7b0fc27b6a69a0acfafda8017489aeb11b2bf4dad36a32e",
+ "version": 24,
+ "sha256": "469d569c9f7fdd7cbe7be47a1ec9db586b4483433369e329a013ce8d3966eaee",
  "notes": [
-  "Fixed: you can get into your saloon in the burned town",
-  "The burned town is properly dark now, with one light on at the bar",
-  "Every bar on screen has a name and a brass frame",
-  "Your balcony guns help on the last night"
+  "New settings page that matches the home menu, with tabs for Graphics, Controls, Sound and Game",
+  "New Bar size slider in Settings, Game: make your bars smaller or bigger"
  ]
 }
