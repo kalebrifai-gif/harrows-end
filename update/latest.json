@@ -1,8 +1,10 @@
 {
- "version": 26,
- "sha256": "ebfc977b120cbc93e8b1cbc87f208afc2603f233c76cbfbd2ed7a8cd19902bdc",
+ "version": 27,
+ "sha256": "65b3422817160f0236bc6aa3323c9edcdc4f3012c0cfc145191d6d0486dfe2dc",
  "notes": [
-  "Fixed: Old Unit 07 no longer turns invisible after you die fighting him",
-  "New games show Level 1 next to the level bar"
+  "Fixed: the last night no longer gets stuck on a wave. Lost zombies come back to you",
+  "The last night shows how many zombies are left",
+  "Endings are for good now: once you finish one, you cannot go back and pick the other",
+  "Save the town and you can still visit the peaceful town, and your own town still has zombies"
  ]
 }
