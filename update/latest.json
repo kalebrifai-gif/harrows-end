@@ -1,10 +1,7 @@
 {
- "version": 21,
- "sha256": "48357eae83475f893f4a46028b5c30043458542b4d31162c57c90f1e421d33e5",
+ "version": 22,
+ "sha256": "a03bbee06d5dadc2f07f405768f011024b8d041cfcc75077c7c3aacb9f0ac40b",
  "notes": [
-  "The north road opens once all six bosses are dead",
-  "Two new endings, and you pick",
-  "Somebody has been leaving notes around town",
-  "Six bosses was never the end of it"
+  "Fixed: Where It Fell now counts when you reach the saucer. If yours was stuck, go back to Dana"
  ]
 }
