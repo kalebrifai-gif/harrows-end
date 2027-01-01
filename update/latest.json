@@ -1,11 +1,12 @@
 {
- "version": 37,
- "sha256": "82d380314e1d634c6739894ff80490805964192c765bd2337e670a221bcb62af",
+ "version": 38,
+ "sha256": "ca9b3f5e0734ba43db55062aa1ef6c6b62dd9d1ba80f8ccbf2aa651704824aa0",
  "notes": [
-  "Your robot moves way better. His feet stay planted when he walks and runs instead of sliding, his ankles bend, and he leans when he takes off, stops and turns.",
-  "His arms swing the right way with his legs now. They were backwards before.",
-  "He bends his knees when he lands a jump and eases to a stop.",
-  "New pistol reload, made in Blender: he tips it up, pops the drum, pushes the rounds in, snaps it shut and twirls it. It works while you run, and every gun still takes the same time to reload.",
-  "Fixed the pistol dropping out of his hand while he reloads."
+  "Everybody moves like they have weight now: the zombies, every boss, Unit 06, future 07, the gunslinger, the crawler, the rider and the townspeople.",
+  "Every zombie has its own walk, with a bad leg that drags and a loose head. They rear back before they grab you, stumble when you shoot them, and drop to their knees or get knocked off their feet when they die.",
+  "Bosses wind up before they swing, and the hit lands when the swing does. Watch for it.",
+  "Unit 06 and future 07 point their guns at you now instead of off to the side.",
+  "Aiming is fixed. The gun doesn't cover your screen anymore, and your hand doesn't go through it.",
+  "The Buffalo Rifle's scope is clear now. Your fingers used to be in the way."
  ]
 }
