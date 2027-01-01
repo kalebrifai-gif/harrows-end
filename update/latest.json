@@ -1,8 +1,11 @@
 {
- "version": 34,
- "sha256": "ccac2709d53fd5309797bdd2da819e758d436486195b8225246eb599a940c56e",
+ "version": 35,
+ "sha256": "7d795ed8efbc6dd5b8abd1e8cf564afd76bff3aafc403385ad38e3dfc84fea45",
  "notes": [
-  "New boss weapon wall in your saloon. Every boss weapon you find goes up with the boss's name under it, and you still keep the weapon.",
-  "Weapons you're missing show as a dark outline, so you can see what's left to find."
+  "Fixed the story scenes: no more floating guns, missing body or standing in the water trough",
+  "You and Old Unit 07 really sit on the stools, hats come off for the drink, and it pours into the top of the jar",
+  "You can't finish Old Unit 07 until he makes it to the church steps and sits down",
+  "Dead zombies fall all the way to the ground instead of floating, even if you shoot them mid-jump",
+  "Pistols hang by your side now, so you can see them"
  ]
 }
