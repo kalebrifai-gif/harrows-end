@@ -1,9 +1,11 @@
 {
- "version": 31,
- "sha256": "a661f7e0b59c091e87acc27436a2572102b4636ca440b5e029f143fdf2d947a1",
+ "version": 32,
+ "sha256": "6fcd9de240c84d0420c7229023ceaaf3ebf9e47791f53458258cc2ff77ba1073",
  "notes": [
-  "The barn at Vane Farm is rebuilt, with stalls, a hay loft you can climb to, and something dead inside",
-  "Go home from the peaceful town at the fence now, right where you came in",
-  "Bug check of the whole map: small fixes to the saucer, the undertaker, the stable, the train rails and the ROAD CLOSED sign"
+  "Something is eating in the barn at Vane Farm some nights. You don't have to go in.",
+  "3 save slots: play, copy or delete them from Saved games on the home menu",
+  "Main menu button on the pause and death screens",
+  "The Runner stays away on your first day and starts on night one",
+  "New scarecrow in the field"
  ]
 }
