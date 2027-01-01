@@ -1,13 +1,11 @@
 {
- "version": 36,
- "sha256": "b5fa1e986d5fefd8915fcaa4847fefb48597319b6c10309de095204fe298cc80",
+ "version": 37,
+ "sha256": "82d380314e1d634c6739894ff80490805964192c765bd2337e670a221bcb62af",
  "notes": [
-  "The mine is redone. The empty STORES rooms are now a Bunkhouse, a Powder Room and a Cave-In",
-  "Bunkhouse: some of the miners in the beds aren't done. There's a key in there too",
-  "Powder Room: fire a gun in there and the whole room blows",
-  "Cave-In: somebody is knocking behind the rocks. Bring dynamite",
-  "The building by the mine is now Cutter's office, with a locked pay safe",
-  "Tipped carts, tools and warnings on the walls all through the tunnels",
-  "Fixed the gap in the walls at the bottom of the ramp"
+  "Your robot moves way better. His feet stay planted when he walks and runs instead of sliding, his ankles bend, and he leans when he takes off, stops and turns.",
+  "His arms swing the right way with his legs now. They were backwards before.",
+  "He bends his knees when he lands a jump and eases to a stop.",
+  "New pistol reload, made in Blender: he tips it up, pops the drum, pushes the rounds in, snaps it shut and twirls it. It works while you run, and every gun still takes the same time to reload.",
+  "Fixed the pistol dropping out of his hand while he reloads."
  ]
 }
