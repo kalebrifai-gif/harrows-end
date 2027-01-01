@@ -1,10 +1,10 @@
 {
- "version": 41,
- "sha256": "b6658c5fb9092d1d7d1c3194f7300b90be336e7deaf14684a547a6b1bb70cd14",
+ "version": 42,
+ "sha256": "7af96b7bb426dd6e0e37c1f5feed6474fcec0928dea641a88e33d1d736731011",
  "notes": [
-  "Full bug check of the whole game: every boss, every cutscene, both endings, and every place you can press E.",
-  "Fixed: bullet streaks hanging frozen in the air during cutscenes, like the sunrise.",
-  "Fixed: the camera getting blocked when future 07's horse goes down.",
-  "When the church falls on the last night, the dust rolls over you now, so you don't see it still standing."
+  "Waypoints. Every mission shows a marker with its name and how far away it is, and it turns green when it's time to go back.",
+  "Waypoints are on the map too, and bounties and the big story get them.",
+  "On the day before the last night, glowing blue outlines show where the spikes go.",
+  "You can turn waypoints off in Settings, under Game."
  ]
 }
