@@ -1,11 +1,13 @@
 {
- "version": 35,
- "sha256": "7d795ed8efbc6dd5b8abd1e8cf564afd76bff3aafc403385ad38e3dfc84fea45",
+ "version": 36,
+ "sha256": "b5fa1e986d5fefd8915fcaa4847fefb48597319b6c10309de095204fe298cc80",
  "notes": [
-  "Fixed the story scenes: no more floating guns, missing body or standing in the water trough",
-  "You and Old Unit 07 really sit on the stools, hats come off for the drink, and it pours into the top of the jar",
-  "You can't finish Old Unit 07 until he makes it to the church steps and sits down",
-  "Dead zombies fall all the way to the ground instead of floating, even if you shoot them mid-jump",
-  "Pistols hang by your side now, so you can see them"
+  "The mine is redone. The empty STORES rooms are now a Bunkhouse, a Powder Room and a Cave-In",
+  "Bunkhouse: some of the miners in the beds aren't done. There's a key in there too",
+  "Powder Room: fire a gun in there and the whole room blows",
+  "Cave-In: somebody is knocking behind the rocks. Bring dynamite",
+  "The building by the mine is now Cutter's office, with a locked pay safe",
+  "Tipped carts, tools and warnings on the walls all through the tunnels",
+  "Fixed the gap in the walls at the bottom of the ramp"
  ]
 }
