@@ -1,9 +1,8 @@
 {
- "version": 33,
- "sha256": "0e299bc02517247f283243bab328e21a17c5ef49711f3e739346775e742795bc",
+ "version": 34,
+ "sha256": "ccac2709d53fd5309797bdd2da819e758d436486195b8225246eb599a940c56e",
  "notes": [
-  "Six new boss weapons: Father & Son, The Canary, The Black Book, The Lure, Last Call and Your Own Arm",
-  "The old boss weapons are gone. If you had one, it turned into that boss's new weapon",
-  "Already beat a boss? His new weapon is waiting where he fell"
+  "New boss weapon wall in your saloon. Every boss weapon you find goes up with the boss's name under it, and you still keep the weapon.",
+  "Weapons you're missing show as a dark outline, so you can see what's left to find."
  ]
 }
