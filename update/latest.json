@@ -1,12 +1,7 @@
 {
- "version": 38,
- "sha256": "ca9b3f5e0734ba43db55062aa1ef6c6b62dd9d1ba80f8ccbf2aa651704824aa0",
+ "version": 39,
+ "sha256": "53288adadc219c56259e9987fcc36c8e2114a21b487c36833ca204ce18d84bea",
  "notes": [
-  "Everybody moves like they have weight now: the zombies, every boss, Unit 06, future 07, the gunslinger, the crawler, the rider and the townspeople.",
-  "Every zombie has its own walk, with a bad leg that drags and a loose head. They rear back before they grab you, stumble when you shoot them, and drop to their knees or get knocked off their feet when they die.",
-  "Bosses wind up before they swing, and the hit lands when the swing does. Watch for it.",
-  "Unit 06 and future 07 point their guns at you now instead of off to the side.",
-  "Aiming is fixed. The gun doesn't cover your screen anymore, and your hand doesn't go through it.",
-  "The Buffalo Rifle's scope is clear now. Your fingers used to be in the way."
+  "Fixed the good ending. It broke right when future 07 rides in to help you on the last night. If you got stuck there, load your save and go again."
  ]
 }
