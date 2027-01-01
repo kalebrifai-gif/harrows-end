@@ -1,11 +1,10 @@
 {
- "version": 40,
- "sha256": "3f8c9c6d6bb622e306befcbf733ba6fa579f489f3c2ac8d0e33c62604f2560cf",
+ "version": 41,
+ "sha256": "b6658c5fb9092d1d7d1c3194f7300b90be336e7deaf14684a547a6b1bb70cd14",
  "notes": [
-  "Your horse moves like a real horse now. She walks, trots, canters and gallops, and each one looks different.",
-  "She tucks her legs when she jumps and sinks when she lands. Standing around, she looks at you, paws the dirt, sniffs the ground and rests a leg.",
-  "You ride with her now: hands on the reins, leaning into the gallop and the turns.",
-  "Future 07's horse got the same, but older, with a limp when it slows down. It goes down harder at the end of the horse fight too.",
-  "Hoof sounds match the hooves."
+  "Full bug check of the whole game: every boss, every cutscene, both endings, and every place you can press E.",
+  "Fixed: bullet streaks hanging frozen in the air during cutscenes, like the sunrise.",
+  "Fixed: the camera getting blocked when future 07's horse goes down.",
+  "When the church falls on the last night, the dust rolls over you now, so you don't see it still standing."
  ]
 }
