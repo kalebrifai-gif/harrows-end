@@ -1,7 +1,11 @@
 {
- "version": 39,
- "sha256": "53288adadc219c56259e9987fcc36c8e2114a21b487c36833ca204ce18d84bea",
+ "version": 40,
+ "sha256": "3f8c9c6d6bb622e306befcbf733ba6fa579f489f3c2ac8d0e33c62604f2560cf",
  "notes": [
-  "Fixed the good ending. It broke right when future 07 rides in to help you on the last night. If you got stuck there, load your save and go again."
+  "Your horse moves like a real horse now. She walks, trots, canters and gallops, and each one looks different.",
+  "She tucks her legs when she jumps and sinks when she lands. Standing around, she looks at you, paws the dirt, sniffs the ground and rests a leg.",
+  "You ride with her now: hands on the reins, leaning into the gallop and the turns.",
+  "Future 07's horse got the same, but older, with a limp when it slows down. It goes down harder at the end of the horse fight too.",
+  "Hoof sounds match the hooves."
  ]
 }
