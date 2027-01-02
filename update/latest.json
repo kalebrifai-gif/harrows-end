@@ -1,10 +1,7 @@
 {
- "version": 42,
- "sha256": "7af96b7bb426dd6e0e37c1f5feed6474fcec0928dea641a88e33d1d736731011",
+ "version": 43,
+ "sha256": "df6736fe520384727989da786548dc6dba447401ee0bef7c7246532c1ee1dd3d",
  "notes": [
-  "Waypoints. Every mission shows a marker with its name and how far away it is, and it turns green when it's time to go back.",
-  "Waypoints are on the map too, and bounties and the big story get them.",
-  "On the day before the last night, glowing blue outlines show where the spikes go.",
-  "You can turn waypoints off in Settings, under Game."
+  "Took out the F8 test key for the Ghost Train. Use the whistle, or wait for it at night."
  ]
 }
