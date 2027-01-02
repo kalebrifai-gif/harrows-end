@@ -1,7 +1,9 @@
 {
- "version": 43,
- "sha256": "df6736fe520384727989da786548dc6dba447401ee0bef7c7246532c1ee1dd3d",
+ "version": 44,
+ "sha256": "a16802951a23e6706153dbcb01a25e5594fbe2a0c7daa3faa0f2a936c5ef7d27",
  "notes": [
-  "Took out the F8 test key for the Ghost Train. Use the whistle, or wait for it at night."
+  "The Last Stop is rebuilt: a real station, real luggage, and wrecked trains piled up all around you.",
+  "The ride there is new. Fog rolls in and the Ghost Train drives right into it.",
+  "When the lights go out, everything turns red."
  ]
 }
